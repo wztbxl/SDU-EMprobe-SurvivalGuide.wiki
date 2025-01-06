@@ -19,7 +19,9 @@ Welcome to SDU-STAR Group
 
 ### 你会学到什么
 - 高能核物理相关物理
+- 熟练的外语
 - 基本代码技巧
-- 服务器
+- 基于服务器的程序计算方法
+- AI for High energy physics
 
 ### 工欲善其事，必先利其器 —— 了解cern root
