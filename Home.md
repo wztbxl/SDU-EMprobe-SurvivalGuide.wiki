@@ -4,11 +4,22 @@
 
 ## 摘要
 
-欢迎来到山东大学STAR组！这里主要以高能核物理实验为主，涉及电磁探针(EMProbes），极端偏心碰撞(UPC)，流(Flow)，coldQCD 等很多不同方向的分析。
+欢迎来到山东大学STAR组！这里主要以高能核物理实验为主，涉及电磁探针(EM Probes），极端偏心碰撞(UPC)，流(Flow)，核子结构与自旋(Spin)等很多不同方向的分析。
 
 
 ### 我是谁
     
-你是一名准备进入高能核物理这个领域的学生，欢迎来到这个领域。在这里你会主要依托美国布鲁克海文国家实验室(Brookhaven National Lab, BNL)内的相对论重离子对撞机（）
+你是一名准备进入高能核物理这个领域的学生，欢迎来到这个领域。
+
+在这里你会主要依托美国布鲁克海文国家实验室(Brookhaven National Lab, BNL)内的相对论重离子对撞机（RHIC，[Relativistic Heavy Ion Collider](https://www.bnl.gov/rhic/)）上的[STAR](https://www.star.bnl.gov/)（[The Solenoidal Tracker at RHIC](https://www.bnl.gov/rhic/star.php)）实验来进行高能核物理相关物理分析。在如今的高能物理实验当中，对于每个实验会成立一个或大或小的国际合作组(Collaboration),在接下来的日子里你会参与到这些合作组的物理分析、硬件升级、软件框架搭建等许多不同方面的的工作。STAR合作组就是针对STAR实验成立的一个大型国际合作组。
+
+当然，除了RHIC-STAR实验，你还会接触多个不同国家的实验，加入到他们所对应的合作组当中去。这里面包括但不限于位于俄罗斯的杜布纳核子联合研究所（The Joint Institute for Nuclear Research,(JINR)[https://jinr.ru/main-en/]）旗下[NICA](https://nica.jinr.ru/)上的[MPD](https://nica.jinr.ru/projects/mpd.php)实验、欧洲核子中心（[Conseil Européen pour la Recherche Nucléaire](https://home.cern/)旗下大型强子对撞机（[Large Hadron Collider](https://home.cern/science/accelerators/large-hadron-collider)，LHC）上的CMS([Compact Muon Solenoid](https://cms.cern/detector))实验等实验。在这里你会学习到高能核物理最前沿的相关知识，锻炼自己的数据分析的技巧，走在该方向的最前沿开阔自己的眼界。同时也会和各个国家的诸位同仁共同合作，提升自己的国际合作、项目管理等多个维度的综合能力。
+
+Welcome to SDU-STAR Group
+
+### 你会学到什么
+- 高能核物理相关物理
+- 基本代码技巧
+- 服务器
 
 ### 工欲善其事，必先利其器 —— 了解cern root
