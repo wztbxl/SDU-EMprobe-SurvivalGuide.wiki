@@ -24,4 +24,6 @@ Welcome to SDU-STAR Group
 - 基于服务器的程序计算方法
 - AI for High energy physics
 
-### 工欲善其事，必先利其器 —— 了解cern root
+### 工欲善其事，必先利其器
+除了物理知识，还有许多工具是你需要在这个探索的旅程中所用到的，这里面包括但不限于
+- [CERN-ROOT](https://root.cern.ch/)，CERN为高能物理数据分析所开发的开源软件框架。(不得不吐槽大家起名字的口味，就像搜STAR会出来很多无关的内容一样，搜ROOT的时候也会出来很多刷机教程= =，建议搜索时root前加上cern)。
