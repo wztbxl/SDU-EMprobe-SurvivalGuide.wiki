@@ -25,6 +25,6 @@ Welcome to SDU-STAR Group
 - 基于服务器的程序计算方法
 - AI for High energy physics
 
-### 工欲善其事，必先利其器
+### [工欲善其事，必先利其器](https://github.com/wztbxl/SDU-EMprobe-SurvivalGuide/wiki/%E5%B7%A5%E6%AC%B2%E5%96%84%E5%85%B6%E4%BA%8B%EF%BC%8C%E5%BF%85%E5%85%88%E5%88%A9%E5%85%B6%E5%99%A8-%E2%80%94%E2%80%94-%E4%BD%A0%E9%9C%80%E8%A6%81%E7%94%A8%E5%88%B0%E7%9A%84%E8%BD%AF%E4%BB%B6%E5%92%8C%E6%9C%8D%E5%8A%A1%E5%99%A8)
 除了物理知识，还有许多工具是你需要在这个探索的旅程中所用到的，这里面包括但不限于
 - [CERN-ROOT](https://root.cern.ch/)，CERN为高能物理数据分析所开发的开源软件框架。(不得不吐槽大家起名字的口味，就像搜STAR会出来很多无关的内容一样，搜ROOT的时候也会出来很多刷机教程= =，建议搜索时root前加上cern)。
